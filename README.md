@@ -17,7 +17,7 @@ I am using this on a 2024 MacBook Pro with an M4 chip.
 I spent several hours porting my Emacs32 configuration files to Neomacs.
 I am posting these files to save others time.
 
-# Speed of startup on Silicon Apple M4
+# Speed of startup on Apple Silicon M4 chip
 
 
 | Core | No. Packages | Startup Time (s)|
@@ -26,6 +26,22 @@ I am posting these files to save others time.
 | Neomacs 0.23 | 315 | 14.56 |
 
 
+# Features of my configuration
+
+My configuration supports the heavy use of these features to support writing academic papers, books, and slideshows:
+
+- Speech-to-Text: Use Whisper for dictation into Emacs and for processing audio files from DVRs via the [whispter-dvr](https://github.com/MooersLab/whisper-dvr).
+- org-mode for [writing project log files]() for tracking plans, decisions, correspondence, and progress on writing projects. Could be adapted to programming projects.
+- LaTeX with org-mode-like functions for writing research papers. See [latex structure](https://github.com/MooersLab/latex-structure), [latex-tempo](https://github.com/MooersLab/latex-tempo), [latex speed commands](https://github.com/MooersLab/latex-speed-commands-el).
+-[Pulldown menu](https://github.com/MooersLab/latex-index-pulldown-el) navigation of the sections of a LaTeX document.
+
+- [Grammarly like frontend for the Language-Too](https://github.com/MooersLab/grammar-card-el) that making editing a joy.
+- Use of my four-digit folder indexing system for project management. The numbers enable rapid navigation between folders and opening of writing log files and manuscript files.
+- [autoslip-roam](): my implementation of folgezettels on top of org-roam. It automates backlink creation, thereby saving time and frustration with hyperlinks.
+- citar for bibliographic management.
+- org-ref for BibTeX and PDF retrieval, auto-renaming, and auto-filing. Copy the DOI to the clipboard and enter C-c C-g to retrieve the BibTeX entry; append it to global.bib, download the corresponding PDF, store it in the correct folder, and rename the PDF to the citekey.
+
+In LaTeX buffers, the `C-c f` prefix folds and unfolds sections with my [latex-fold-subsections](https://github.com/MooersLab/latex-fold-subsection-el) package.
 
 
 
@@ -47,8 +63,8 @@ git clone https://github.com/MooersLab/neomacs-minimal-init.git ~/minimal-neoema
 ```
 
 Then start Emacs with the `nng` alias described below.
-The first start takes several minutes because straight.el clones and builds 314 packages.
-Later starts are much faster.
+The first start takes several minutes because straight.el clones and builds many of the 315 packages.
+Later starts are much faster; see the table above.
 
 Git must be installed beforehand.
 Several packages also call external programs, such as aspell, fswatch, and ltex-ls-plus.
@@ -56,6 +72,8 @@ You can install these programs with Homebrew or MacPorts.
 A package whose program is missing reports this in the `*Messages*` or `*Warnings*` buffer.
 
 # Files
+
+I manually edited these files from [here](https://github.com/MooersLab/emacs32-minimal-init) to customize them for use with neomacs.
 
 | File                           | Source               | Purpose                                                                    |
 |--------------------------------|----------------------|----------------------------------------------------------------------------|
@@ -72,7 +90,7 @@ This layout lets me update `early-init.el` and `init.el` from upstream without t
 
 # Keeping personal settings in a private file
 
-Some settings only make sense on one computer.
+Some settings need to be kept private.
 Examples are packages that I am still developing and load from a local folder, paths to my own notes and data, and my e-mail address.
 These settings do not belong in a shared file.
 A reader would have to find them and comment them out before Emacs would start.
@@ -145,19 +163,6 @@ The `nmg` alias starts the GUI, and the `nmt` alias starts Emacs in the terminal
 On a Mac keyboard, the Option key serves as Meta in the terminal.
 The configuration also supports using the Alt (or Command) key as Meta.
 
-# Features
-
-My configuration supports the heavy use of these features:
-
-- Speech-to-Text: Use of Whisper for dictation into Emacs and for processing audio files from DVRs.
-- org-mode for writing project log files for tracking plans, decisions, correspondence, and progress.
-- LaTeX with org-mode-like functions for writing research papers.
-- Use of my four-digit folder indexing system for project management. The numbers enable rapid navigation between folders and opening of writing log file and manuscript files.
-- autoslip-roam: my implementation of folgezettels on top of org-roam. It automates backlink creation, thereby saving time.
-- citar for bibliographic management.
-- org-ref for BibTeX and PDF retrieval, auto-renaming, and auto-filing.
-
-In LaTeX buffers, the `C-c f` prefix folds and unfolds sections with my [latex-fold-subsections](https://github.com/MooersLab/latex-fold-subsection-el) package.
 
 # Update history
 
