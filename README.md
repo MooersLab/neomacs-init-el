@@ -33,6 +33,7 @@ My configuration supports the heavy use of these features to support writing aca
 - Speech-to-Text: Use Whisper for dictation into Emacs and for processing audio files from DVRs via the [whispter-dvr](https://github.com/MooersLab/whisper-dvr).
 - org-mode for [writing project log files]() for tracking plans, decisions, correspondence, and progress on writing projects. Could be adapted to programming projects.
 - LaTeX with org-mode-like functions for writing research papers. See [latex structure](https://github.com/MooersLab/latex-structure), [latex-tempo](https://github.com/MooersLab/latex-tempo), [latex speed commands](https://github.com/MooersLab/latex-speed-commands-el).
+  
 -[Pulldown menu](https://github.com/MooersLab/latex-index-pulldown-el) navigation of the sections of a LaTeX document.
 
 - [Grammarly like frontend for the Language-Too](https://github.com/MooersLab/grammar-card-el) that making editing a joy.
