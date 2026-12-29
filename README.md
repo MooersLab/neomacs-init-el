@@ -17,6 +17,18 @@ I am using this on a 2024 MacBook Pro with an M4 chip.
 I spent several hours porting my Emacs32 configuration files to Neomacs.
 I am posting these files to save others time.
 
+# Speed of startup on Silicon Apple M4
+
+|------|-----|-----|
+| Core | No. Packages | Startup Time (s)|
+|------|-----|-----|
+| GNU Emacs 32 | 317 | 19.38 |
+| Neomacs 0.23 | 315 | 14.56 |
+|------|-----|-----|
+
+
+
+
 # Installing neomacs
 
 I installed neomacs as follows with Homebrew:
