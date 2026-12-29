@@ -31,11 +31,9 @@ I am posting these files to save others time.
 My configuration supports the heavy use of these features to support writing academic papers, books, and slideshows:
 
 - Speech-to-Text: Use Whisper for dictation into Emacs and for processing audio files from DVRs via the [whisper-dvr](https://github.com/MooersLab/whisper-dvr).
-- org-mode for [writing project log files]() for tracking plans, decisions, correspondence, and progress on writing projects. Could be adapted to programming projects.
+- org-mode for [writing project log files](https://github.com/MooersLab/writingLogTemplateInOrg) for tracking plans, decisions, correspondence, and progress on writing projects. Could be adapted to programming projects.
 - LaTeX with org-mode-like functions for writing research papers. See [latex structure](https://github.com/MooersLab/latex-structure), [latex-tempo](https://github.com/MooersLab/latex-tempo), [latex speed commands](https://github.com/MooersLab/latex-speed-commands-el).
-  
 - [Pulldown menu](https://github.com/MooersLab/latex-index-pulldown-el) navigation of the sections of a LaTeX document.
-
 - [Grammarly like frontend for the Language-Too](https://github.com/MooersLab/grammar-card-el) that making editing a joy.
 - Use of my four-digit folder indexing system for project management. The numbers enable rapid navigation between folders and opening of writing log files and manuscript files.
 - [autoslip-roam](): my implementation of folgezettels on top of org-roam. It automates backlink creation, thereby saving time and frustration with hyperlinks.
