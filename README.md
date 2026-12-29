@@ -19,12 +19,12 @@ I am posting these files to save others time.
 
 # Speed of startup on Silicon Apple M4
 
-|------|-----|-----|
+
 | Core | No. Packages | Startup Time (s)|
 |------|-----|-----|
 | GNU Emacs 32 | 317 | 19.38 |
 | Neomacs 0.23 | 315 | 14.56 |
-|------|-----|-----|
+
 
 
 
